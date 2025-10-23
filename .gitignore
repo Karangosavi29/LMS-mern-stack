@@ -1,0 +1,46 @@
+# =========================
+# Node / Backend
+# =========================
+node_modules/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Uploads and logs
+uploads/
+logs/
+*.log
+
+# =========================
+# React / Frontend
+# =========================
+elearning-frontend/node_modules/
+elearning-frontend/.env
+elearning-frontend/.env.local
+elearning-frontend/.env.development.local
+elearning-frontend/.env.production.local
+elearning-frontend/build/
+elearning-frontend/dist/
+elearning-frontend/.vscode/
+elearning-frontend/npm-debug.log*
+elearning-frontend/yarn-debug.log*
+elearning-frontend/yarn-error.log*
+
+# =========================
+# Editor & System Files
+# =========================
+.vscode/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+coverage/
+*.tmp
